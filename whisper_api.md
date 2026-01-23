@@ -1,5 +1,5 @@
 # Whisper API Documentation (`whisper.cpp`)
-
+https://docs.google.com/document/d/1vdYEOwea0DyieQk0Z62n4qJ3MQ_jn8b2rEFdqXN8dzI/edit?usp=sharing
 ## Tổng quan
 
 Vòng đời:
